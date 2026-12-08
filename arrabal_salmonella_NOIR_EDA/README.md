@@ -89,3 +89,5 @@ Definición de fuente de datos: https://rdrr.io/rforge/Epi/man/S.typh.html
 Datos reales: `S.typh` del paquete R `Epi` (brote *Salmonella Typhimurium*, 1996, Fionia/Dinamarca). Estudio retrospectivo de casos y controles **emparejados** por edad, sexo y residencia. Los controles fueron seleccionados; **47 casos y 89 controles entre 136 participantes no indican incidencia poblacional**. El campo `plant7` es una asociación de trazabilidad con una planta de procesado, no una confirmación microbiológica de origen.
 
 Fuentes y forma de extracción en [`guias/ORIGEN_Y_LIMITACIONES.md`](guias/ORIGEN_Y_LIMITACIONES.md).
+
+Respuestas de la actividad en el cuaderno Alumnado por MDA
